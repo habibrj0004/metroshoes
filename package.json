@@ -1,0 +1,16 @@
+{
+  "name": "metro-shoes",
+  "version": "2.0.0",
+  "description": "Metro Shoes storefront: static site, zero-dependency Node.js server, accounts and admin panel",
+  "private": true,
+  "scripts": {
+    "start": "node local-server.js",
+    "dev": "node local-server.js",
+    "data": "node build-data.js",
+    "validate": "node validate.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "license": "UNLICENSED"
+}

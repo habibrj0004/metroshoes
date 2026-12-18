@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Metro Shoes data model",
+  "description": "Shape of the records stored by local-server.js in db.json and by the browser in localStorage.",
+  "definitions": {
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "cat", "sub", "price", "img", "colours", "sizes"],
+      "properties": {
+        "id": { "type": "string" }, "name": { "type": "string" },
+        "cat": { "enum": ["Shoes", "Handbags", "Accessories"] }, "sub": { "type": "string" },
+        "price": { "type": "integer", "minimum": 0, "description": "PKR" },
+        "sale": { "type": ["integer", "null"] }, "rating": { "type": "number", "minimum": 0, "maximum": 5 },
+        "img": { "type": "string", "description": "File name in the project root" },
+        "colours": { "type": "array", "items": { "type": "object", "required": ["name", "hex"] } },
+        "sizes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "user": {
+      "type": "object", "required": ["id", "name", "email", "role", "pass", "created"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" }, "email": { "type": "string", "format": "email" }, "role": { "enum": ["customer", "admin"] }, "pass": { "type": "string", "description": "SHA-256 hash, never plain text" }, "created": { "type": "string", "format": "date-time" } }
+    },
+    "order": {
+      "type": "object", "required": ["id", "cur", "name", "email", "payment", "lines", "total", "stage"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^MS-\\d+$" }, "uid": { "type": ["string", "null"] }, "cur": { "enum": ["PKR", "GBP"] },
+        "payment": { "enum": ["CARD", "BANK", "COD"] }, "total": { "type": "number" }, "stage": { "type": "integer", "minimum": 0, "maximum": 6 },
+        "lines": { "type": "array", "items": { "type": "object", "required": ["name", "qty"] } }
+      }
+    }
+  },
+  "type": "object",
+  "properties": {
+    "products": { "type": "array", "items": { "$ref": "#/definitions/product" } },
+    "users": { "type": "array", "items": { "$ref": "#/definitions/user" } },
+    "orders": { "type": "array", "items": { "$ref": "#/definitions/order" } }
+  }
+}

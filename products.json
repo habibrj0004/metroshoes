@@ -1,0 +1,600 @@
+{
+  "currency": "PKR",
+  "rate": 367.5,
+  "promos": {
+    "WELCOME10": {
+      "pct": 10,
+      "min": 3000
+    },
+    "FLAT500": {
+      "off": 500,
+      "min": 5000
+    },
+    "PLUM15": {
+      "pct": 15,
+      "min": 8000
+    }
+  },
+  "products": [
+    {
+      "id": "aurora-block-heel",
+      "name": "Aurora Block Heel",
+      "cat": "Shoes",
+      "sub": "Heels",
+      "price": 8500,
+      "sale": null,
+      "rating": 4.8,
+      "img": "heel.jpg",
+      "colours": [
+        {
+          "name": "Plum",
+          "hex": "#5a2a5e",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#c9a24b"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": true,
+      "blurb": "A sculpted block heel in soft nappa leather — cushioned underfoot for long evenings."
+    },
+    {
+      "id": "soraya-stiletto",
+      "name": "Soraya Stiletto",
+      "cat": "Shoes",
+      "sub": "Heels",
+      "price": 9800,
+      "sale": 7800,
+      "rating": 4.6,
+      "img": "heel.jpg",
+      "colours": [
+        {
+          "name": "Ruby",
+          "hex": "#a3243b",
+          "hex2": "#222222"
+        },
+        {
+          "name": "Nude",
+          "hex": "#d7b49e",
+          "hex2": "#8a5a44"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": true,
+      "blurb": "The stiletto, refined: a slender 85 mm heel, pointed toe and a satin-finish upper."
+    },
+    {
+      "id": "mina-ballet-flat",
+      "name": "Mina Ballet Flat",
+      "cat": "Shoes",
+      "sub": "Flats",
+      "price": 4200,
+      "sale": null,
+      "rating": 4.5,
+      "img": "flat.jpg",
+      "colours": [
+        {
+          "name": "Rose",
+          "hex": "#d98ca0",
+          "hex2": "#7a3b4c"
+        },
+        {
+          "name": "Navy",
+          "hex": "#27395f",
+          "hex2": "#c9a24b"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": false,
+      "blurb": "A soft leather ballet flat with a pleated vamp and a flexible rubber sole."
+    },
+    {
+      "id": "zara-pointed-flat",
+      "name": "Zara Pointed Flat",
+      "cat": "Shoes",
+      "sub": "Flats",
+      "price": 4800,
+      "sale": 3900,
+      "rating": 4.4,
+      "img": "flat.jpg",
+      "colours": [
+        {
+          "name": "Sand",
+          "hex": "#cdb18b",
+          "hex2": "#6f5436"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#777777"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": false,
+      "blurb": "A clean pointed-toe flat that moves from desk to dinner without a second thought."
+    },
+    {
+      "id": "palm-strap-sandal",
+      "name": "Palm Strap Sandal",
+      "cat": "Shoes",
+      "sub": "Sandals",
+      "price": 3600,
+      "sale": null,
+      "rating": 4.3,
+      "img": "sandal.jpg",
+      "colours": [
+        {
+          "name": "Tan",
+          "hex": "#b8814f",
+          "hex2": "#5b3a1d"
+        },
+        {
+          "name": "White",
+          "hex": "#f2efe8",
+          "hex2": "#c9a24b"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": false,
+      "blurb": "Two hand-finished straps, a contoured footbed and a low stacked heel."
+    },
+    {
+      "id": "layla-gem-sandal",
+      "name": "Layla Gem Sandal",
+      "cat": "Shoes",
+      "sub": "Sandals",
+      "price": 5200,
+      "sale": null,
+      "rating": 4.7,
+      "img": "sandal.jpg",
+      "colours": [
+        {
+          "name": "Gold",
+          "hex": "#c9a24b",
+          "hex2": "#5a2a5e"
+        },
+        {
+          "name": "Silver",
+          "hex": "#b9bcc4",
+          "hex2": "#3a3f4b"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": true,
+      "blurb": "Slim crystal-set straps on a delicate heel — the evening sandal."
+    },
+    {
+      "id": "metro-street-sneaker",
+      "name": "Metro Street Sneaker",
+      "cat": "Shoes",
+      "sub": "Sneakers",
+      "price": 6900,
+      "sale": 5500,
+      "rating": 4.9,
+      "img": "sneaker.jpg",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f4f1ea",
+          "hex2": "#5a2a5e"
+        },
+        {
+          "name": "Mint",
+          "hex": "#8fcfb6",
+          "hex2": "#2b5a49"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": true,
+      "blurb": "A chunky-soled leather sneaker built for city pavements. Padded collar, gum sole."
+    },
+    {
+      "id": "ayla-ankle-boot",
+      "name": "Ayla Ankle Boot",
+      "cat": "Shoes",
+      "sub": "Boots",
+      "price": 11500,
+      "sale": null,
+      "rating": 4.8,
+      "img": "boot.svg",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6d4528",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Black",
+          "hex": "#1e1e22",
+          "hex2": "#8a8a92"
+        }
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "featured": false,
+      "blurb": "A leather ankle boot with a side zip, pull tab and a 60 mm block heel."
+    },
+    {
+      "id": "noor-leather-tote",
+      "name": "Noor Leather Tote",
+      "cat": "Handbags",
+      "sub": "Totes",
+      "price": 12000,
+      "sale": null,
+      "rating": 4.9,
+      "img": "tote.jpg",
+      "colours": [
+        {
+          "name": "Cognac",
+          "hex": "#9a5b2b",
+          "hex2": "#4a2a12"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#c9a24b"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": true,
+      "blurb": "A full-grain leather tote with a suede lining, gilt hardware and room for a 14-inch laptop."
+    },
+    {
+      "id": "hira-evening-clutch",
+      "name": "Hira Evening Clutch",
+      "cat": "Handbags",
+      "sub": "Clutches",
+      "price": 5400,
+      "sale": null,
+      "rating": 4.6,
+      "img": "clutch.jpg",
+      "colours": [
+        {
+          "name": "Gold",
+          "hex": "#c9a24b",
+          "hex2": "#5a2a5e"
+        },
+        {
+          "name": "Emerald",
+          "hex": "#1f6b55",
+          "hex2": "#d9c48a"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "A structured box clutch with a detachable chain and a satin interior."
+    },
+    {
+      "id": "sana-crossbody",
+      "name": "Sana Crossbody",
+      "cat": "Handbags",
+      "sub": "Crossbody",
+      "price": 7600,
+      "sale": 6200,
+      "rating": 4.7,
+      "img": "cross.jpg",
+      "colours": [
+        {
+          "name": "Plum",
+          "hex": "#5a2a5e",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Sand",
+          "hex": "#cdb18b",
+          "hex2": "#6f5436"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": true,
+      "blurb": "A compact crossbody with three compartments and an adjustable woven strap."
+    },
+    {
+      "id": "dua-mini-tote",
+      "name": "Dua Mini Tote",
+      "cat": "Handbags",
+      "sub": "Totes",
+      "price": 9400,
+      "sale": null,
+      "rating": 4.5,
+      "img": "tote.jpg",
+      "colours": [
+        {
+          "name": "Rose",
+          "hex": "#d98ca0",
+          "hex2": "#7a3b4c"
+        },
+        {
+          "name": "Cream",
+          "hex": "#efe6d4",
+          "hex2": "#a58a5a"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "The tote, scaled down: structured handles, magnet flap and a padded phone pocket."
+    },
+    {
+      "id": "kiran-bridal-clutch",
+      "name": "Kiran Bridal Clutch",
+      "cat": "Handbags",
+      "sub": "Clutches",
+      "price": 6800,
+      "sale": null,
+      "rating": 4.8,
+      "img": "clutch.jpg",
+      "colours": [
+        {
+          "name": "Ivory",
+          "hex": "#f3ecdc",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Blush",
+          "hex": "#efc9c4",
+          "hex2": "#a65b5b"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "Hand-embroidered zari on ivory silk, finished with a pearl clasp."
+    },
+    {
+      "id": "fiza-day-crossbody",
+      "name": "Fiza Day Crossbody",
+      "cat": "Handbags",
+      "sub": "Crossbody",
+      "price": 8200,
+      "sale": null,
+      "rating": 4.4,
+      "img": "cross.jpg",
+      "colours": [
+        {
+          "name": "Teal",
+          "hex": "#1f6f78",
+          "hex2": "#e0c98a"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#999999"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "A relaxed day bag in pebbled leather with brushed brass hardware."
+    },
+    {
+      "id": "classic-leather-belt",
+      "name": "Classic Leather Belt",
+      "cat": "Accessories",
+      "sub": "Belts",
+      "price": 2400,
+      "sale": null,
+      "rating": 4.5,
+      "img": "classic-leather-belt.jpg",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6d4528",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#c9a24b"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "A 30 mm full-grain belt with a hand-polished brass buckle."
+    },
+    {
+      "id": "silk-print-scarf",
+      "name": "Silk Print Scarf",
+      "cat": "Accessories",
+      "sub": "Scarves",
+      "price": 2900,
+      "sale": 2200,
+      "rating": 4.6,
+      "img": "scarf.jpg",
+      "colours": [
+        {
+          "name": "Plum",
+          "hex": "#7b3f86",
+          "hex2": "#f2d28b"
+        },
+        {
+          "name": "Teal",
+          "hex": "#2a8791",
+          "hex2": "#f4e3b2"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "A 90 cm silk twill square, digitally printed in our house motifs and hand-rolled at the edge."
+    },
+    {
+      "id": "zip-wallet",
+      "name": "Zip Wallet",
+      "cat": "Accessories",
+      "sub": "Wallets",
+      "price": 3100,
+      "sale": null,
+      "rating": 4.4,
+      "img": "wallet.jpg",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#222222",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Rose",
+          "hex": "#d98ca0",
+          "hex2": "#7a3b4c"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": true,
+      "blurb": "A zip-around wallet with eight card slots, a coin gusset and a wrist strap."
+    },
+    {
+      "id": "cat-eye-sunglasses",
+      "name": "Cat-Eye Sunglasses",
+      "cat": "Accessories",
+      "sub": "Sunglasses",
+      "price": 3800,
+      "sale": null,
+      "rating": 4.7,
+      "img": "shades.jpg",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1c1c20",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Tortoise",
+          "hex": "#7b4a24",
+          "hex2": "#d8b36a"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "Acetate cat-eye frames with UV400 scratch-resistant lenses and a vegan case."
+    },
+    {
+      "id": "pearl-chain-belt",
+      "name": "Pearl Chain Belt",
+      "cat": "Accessories",
+      "sub": "Belts",
+      "price": 2700,
+      "sale": null,
+      "rating": 4.3,
+      "img": "pearl-chain-belt-gold.jpg",
+      "colours": [
+        {
+          "name": "Gold",
+          "hex": "#c9a24b",
+          "hex2": "#f4efe3"
+        },
+        {
+          "name": "Silver",
+          "hex": "#b9bcc4",
+          "hex2": "#f4efe3"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "Faux pearls on a gold-tone chain — a waist accent for dresses and blazers."
+    },
+    {
+      "id": "everyday-card-holder",
+      "name": "Everyday Card Holder",
+      "cat": "Accessories",
+      "sub": "Wallets",
+      "price": 1500,
+      "sale": null,
+      "rating": 4.2,
+      "img": "wallet.jpg",
+      "colours": [
+        {
+          "name": "Plum",
+          "hex": "#5a2a5e",
+          "hex2": "#c9a24b"
+        },
+        {
+          "name": "Tan",
+          "hex": "#b8814f",
+          "hex2": "#5b3a1d"
+        }
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "featured": false,
+      "blurb": "A slim four-slot card case in saffiano leather with a central bill pocket."
+    }
+  ]
+}

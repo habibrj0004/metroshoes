@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Metro Shoes — Footwear, Bags &amp; Accessories</title>
+<meta name="description" content="Metro Shoes: heels, flats, sandals, sneakers, boots, handbags and accessories delivered across Pakistan and the United Kingdom.">
+<meta name="theme-color" content="#35133d">
+<meta property="og:title" content="Metro Shoes — Step into style">
+<meta property="og:description" content="Footwear, handbags and accessories for Pakistan and the UK.">
+<meta property="og:image" content="og-image.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<div class="topbar"><span>Free delivery over Rs 10,000 in Pakistan · Complimentary returns within 14 days</span><span>Currency: <button data-cur="PKR">PKR</button> · <button data-cur="GBP">GBP</button></span></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#/"><img src="logo.svg" alt=""><span><b>Metro Shoes</b><small>Step into style</small></span></a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#/shop/Shoes">Shoes</a><a href="#/shop/Handbags">Handbags</a><a href="#/shop/Accessories">Accessories</a><a href="#/track">Track order</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" id="bSearch" aria-label="Search"></button><button class="tool" id="bTheme" aria-label="Toggle dark mode"></button>
+    <a class="tool" href="#/account" aria-label="My account" id="bUser"></a><a class="tool" href="#/cart" aria-label="Bag" id="bCart"></a>
+    <button class="tool burger" id="bMenu" aria-label="Menu"></button>
+  </div>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#/"><img src="logo.svg" alt=""><span><b>Metro Shoes</b><small>Step into style</small></span></a><p style="margin-top:16px">Footwear, handbags and finishing touches from Pakistan's high street — now delivered to the United Kingdom.</p></div>
+    <div><h5>Shop</h5><a href="#/shop/Shoes">Shoes</a><a href="#/shop/Handbags">Handbags</a><a href="#/shop/Accessories">Accessories</a><a href="#/shop">All products</a></div>
+    <div><h5>Help</h5><a href="#/track">Track an order</a><a href="#/payments">Payments &amp; bank details</a><a href="#/faq">FAQ</a><a href="#/contact">Contact us</a></div>
+    <div><h5>Company</h5><a href="#/about">About us</a><a href="#/account">My account</a><a href="#/admin">Staff login</a><a href="#/faq">Delivery &amp; returns</a><a href="#/payments">Metro Bank transfer</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Metro Shoes. Prices in PKR or GBP. Checkout is a sandbox demo — no money moves.</div>
+</div></footer>
+<div class="veil" id="veil"><div class="sbox"><input id="q" placeholder="Search heels, totes, belts…" autocomplete="off"><div id="qres"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<noscript><p style="padding:40px;text-align:center">Metro Shoes needs JavaScript enabled.</p></noscript>
+<script src="products.js"></script>
+<script src="store.js"></script>
+<script src="account.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
